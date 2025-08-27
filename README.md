@@ -1,0 +1,2 @@
+# Minipathak-
+Education is power 
